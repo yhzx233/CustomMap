@@ -10,7 +10,8 @@
         "tags": [
             "platform:levilamina",
             "type:mod",
-            "custommap"
+            "custommap",
+            "decoration"
         ]
     },
     "asset_url": "https://github.com/yhzx233/CustomMap/releases/download/v1.3.6/CustomMap-windows-x64.zip",
